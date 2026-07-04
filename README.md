@@ -1,2 +1,3 @@
-# torflow
-Cloud-native API Gateway and Traffic Management Platform built with Java, Spring Boot, React, Redis, and AI-powered operational insights.
+# Cloud-native API Gateway & Traffic Management Platform
+
+**Version:** v0.1.0-alpha
